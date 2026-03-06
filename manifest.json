@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Editor VOL Pro",
+  "version": "1.0",
+  "description": "Editor avançado integrado ao Viva o Linux.",
+  "permissions": ["activeTab"],
+  "web_accessible_resources": [
+    {
+      "resources": ["index.html", "style.css", "script.js"],
+      "matches": ["*://www.vivaolinux.com.br/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.vivaolinux.com.br/contribuir/dicas/*",
+        "*://www.vivaolinux.com.br/contribuir/artigo/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
